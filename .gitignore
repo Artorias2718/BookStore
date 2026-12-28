@@ -1,0 +1,14 @@
+# NetBeans private user settings & local cache
+**/nbproject/private/
+**/.nb-gradle/
+
+# NetBeans generated build outputs
+**/nbbuild/
+**/dist/
+**/nbdist/
+**/build/
+
+# Optional: Local Maven/NetBeans action overrides
+nbactions.xml
+nb-configuration.xml
+
